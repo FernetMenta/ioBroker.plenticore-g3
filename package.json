@@ -37,7 +37,7 @@
     "@iobroker/testing": "^6.3.4",
     "@iobroker/types": "^7.2.2",
     "@sinonjs/referee-sinon": "^12.0.1",
-    "@tsconfig/node22": "^22.0.6",
+    "@tsconfig/node22": "^22.0.7",
     "@types/node": "^22.20.7",
     "coffee-script": "^1.12.7",
     "globals": "^17.15.0",
